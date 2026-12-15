@@ -1,0 +1,2011 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.44.35217.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/www/equipment.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "72b9725804320fa46a66d1e3ba10825783581184477aa484e29d3520511977cd"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/www/equipment.h"
+          },
+          "hashes": {
+            "sha-256": "d06a0677c5a45e8ac96c85d29394d35aa273202de7c9c8d657bfc78ccd52f4e7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/www/main.h"
+          },
+          "hashes": {
+            "sha-256": "4a05d07e4f56246b0bccc5f15d37a45ab17abc207e2fb5d4780350be6db3f3ac"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics.hpp"
+          },
+          "hashes": {
+            "sha-256": "eb183bdde478065ea982f4451b65cacc3e9b77072795a05c8b0fbdd16dd9bf82"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/blendmode.hpp"
+          },
+          "hashes": {
+            "sha-256": "67f8a75cd8421617f1c7dc032e439c09ca86b514f58459f49a0ff61f9ad502a8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/export.hpp"
+          },
+          "hashes": {
+            "sha-256": "7affed22268619c34d3aecb46ebaa5c0a91b0ff28fa5075ebdc2924316fa5f98"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/config.hpp"
+          },
+          "hashes": {
+            "sha-256": "5940d5b07bd7010de838bcc7a61e36e1bffb0060b140500217fe7dda3f482fed"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/circleshape.hpp"
+          },
+          "hashes": {
+            "sha-256": "af34a1b51aad27f922ae1cc713313fba8a7e1f71e37d2b8f2c53f15e43db0556"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/shape.hpp"
+          },
+          "hashes": {
+            "sha-256": "b4d43e4b392320de096fb82032068f2dcb4639c9c16813a083d726fa7dabe658"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/color.hpp"
+          },
+          "hashes": {
+            "sha-256": "e03c5c222228e23026f68353ccc3d6d486ce2c4511db4a2266dac060551e1fdd"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/color.inl"
+          },
+          "hashes": {
+            "sha-256": "509b90319318a0312d2cbf414266cfe6512d807abf1e8cf00902deed43d1ced3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/drawable.hpp"
+          },
+          "hashes": {
+            "sha-256": "0cad9bc771138aa30ee2a395272c54f05db176839988cd8017b198943eecadf2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/primitivetype.hpp"
+          },
+          "hashes": {
+            "sha-256": "e1be0d2576fc882a52d56f87303768376c00beaceca9a4bdbfcd9e1d9fdbb3a2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/rect.hpp"
+          },
+          "hashes": {
+            "sha-256": "e6a084082af0a92f37d97c8f33abf57496130609d65cb0031bd2ad7bfc7cc6bc"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/vector2.hpp"
+          },
+          "hashes": {
+            "sha-256": "af1c12e0114122094e3fc02c20c87d115058f6bde2de9b24cb412271eadcd57c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/export.hpp"
+          },
+          "hashes": {
+            "sha-256": "96c5077f932c9488ec1a67a278f2e7351bfab2793f8f7dd89e840616e30365a4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/angle.hpp"
+          },
+          "hashes": {
+            "sha-256": "ad9c70a225b250934578e7876d4cb1c3123a2b95a892e51bb694b18d38bb60bf"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/angle.inl"
+          },
+          "hashes": {
+            "sha-256": "293e8686412da732a7013f73cf5e9f91bcee17d0a79bb5ed702e95dcb9892a2b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/vector2.inl"
+          },
+          "hashes": {
+            "sha-256": "882d11422ef03d3e56e5b269c4dfbcc8f1f14e72e65ff3fe4ee4ad8d01caef3d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/rect.inl"
+          },
+          "hashes": {
+            "sha-256": "5f47dcaccbbfc4bd9d061520acd13afc9b196c0f7c8376d5633b21622821d9ee"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/renderstates.hpp"
+          },
+          "hashes": {
+            "sha-256": "0245b79cf59b5c88727c293fa3b015cafd6f546bb250111f04c2db368db3a0f0"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/coordinatetype.hpp"
+          },
+          "hashes": {
+            "sha-256": "40b998568311460db388cc18dbaa1a1ffb45147c11d9e732ec410e99fb168375"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/stencilmode.hpp"
+          },
+          "hashes": {
+            "sha-256": "5ecd02f07003aa5fc5f6fb5a4409a0ea59c8ee70070ce340ce0a8e735b11f454"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/transform.hpp"
+          },
+          "hashes": {
+            "sha-256": "cd1eb9e9b65490f336c6a26314a0bc8fc6953f8195aa7f31cebed517e860b810"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/transform.inl"
+          },
+          "hashes": {
+            "sha-256": "28975f13064dc20961e6a49d43fdc069411a1efc074592c0d1a87f18d8d87d58"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/transformable.hpp"
+          },
+          "hashes": {
+            "sha-256": "0fe3d4f118e90e47db0b767d3f2dc4667e2e089158cc124bc4f6b1a7bf453a0f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/vertexarray.hpp"
+          },
+          "hashes": {
+            "sha-256": "b4774e205808d5c09c9fb2b0ef52a5a3e8b4ee5a426c75180bb1c4f0883983d5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/vertex.hpp"
+          },
+          "hashes": {
+            "sha-256": "ac9ce75ac58d0b409565164b3617c37f86b6d0f5910d4a36e0f9e7b18e91f92f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/convexshape.hpp"
+          },
+          "hashes": {
+            "sha-256": "2e61da501dc3e9faa1d7d5959a22ea723ea85240daa12e30d7bf076ba6e80809"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/font.hpp"
+          },
+          "hashes": {
+            "sha-256": "9250c2d9c76f3938e7dca3e9405bc6ed7143c76f6cc3634f7211aedafec17b91"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/glyph.hpp"
+          },
+          "hashes": {
+            "sha-256": "2524240c3464353b875db25be366b6f03c99117385d0dbcc462725e1c961702c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/texture.hpp"
+          },
+          "hashes": {
+            "sha-256": "f7f411da9d61b798a348c20793f9788de86ebe73cd261ed715cf015286adde27"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/glresource.hpp"
+          },
+          "hashes": {
+            "sha-256": "9b95e70abe50cf97c940b3e90146b3654814d176c29bf6519e8d75d01f3f73d0"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/export.hpp"
+          },
+          "hashes": {
+            "sha-256": "525c927aa6c19b5ffb4b9b30594b52c84abd702d9a46291bb7d53b114eb46217"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/image.hpp"
+          },
+          "hashes": {
+            "sha-256": "b7f7af8c270b3abf85df3d760239019eff44693d44a05e35b52b02095ee918a5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/rectangleshape.hpp"
+          },
+          "hashes": {
+            "sha-256": "1cceee3336e2cc3d86abdfb1583e88593d8f6b099079b50837f0acc4a57d9a5e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/rendertarget.hpp"
+          },
+          "hashes": {
+            "sha-256": "c02d51364e3e0f2e4c94eb339957c0823bf2c1dac15c137cabefa4f72fb747bd"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/view.hpp"
+          },
+          "hashes": {
+            "sha-256": "5846951162ced5437f9083ecccfb09bc85e585a00bbbfb698919514975d35602"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/rendertexture.hpp"
+          },
+          "hashes": {
+            "sha-256": "7e5f49f4c152cce18f76bd7ab824840169b261c2e4ebf79edd2a138394f90ce6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/contextsettings.hpp"
+          },
+          "hashes": {
+            "sha-256": "fba1e9b7f387476f6a1785f1a5ae67e3154eca40dafc2923990ebd5fd2f8cf10"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/renderwindow.hpp"
+          },
+          "hashes": {
+            "sha-256": "377d80e1d6d640409cce30aff88f0f2c97b8360e7baece893c3f103f2cf795e4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/videomode.hpp"
+          },
+          "hashes": {
+            "sha-256": "221f06f621b739cea61e4f8738f08ce750fd8e61f685105a758348222fb25c3a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/window.hpp"
+          },
+          "hashes": {
+            "sha-256": "d33c7d96328be4ea5a711683026d55154a9c5013645ee7d0d89649db4ee401e8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/windowbase.hpp"
+          },
+          "hashes": {
+            "sha-256": "cb94cfbc361841fdb27955d79b24e5645d5f0b5e864f993649e7a875b87832ca"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/vulkan.hpp"
+          },
+          "hashes": {
+            "sha-256": "78285a7f15a5ee94918c269c61cd64a501438d8cab36d180000937ea09dbd3da"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/windowenums.hpp"
+          },
+          "hashes": {
+            "sha-256": "74974134beadb94de72ec8d8bb03d3ed56ea715ed893e97e82ba189d47c3414b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/windowhandle.hpp"
+          },
+          "hashes": {
+            "sha-256": "b122614994d891980bb0c7fe80dc4540d7acaebbb38aef669b2e067c8e648b04"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/time.hpp"
+          },
+          "hashes": {
+            "sha-256": "2d9d8ceb1e3d69e08f0196c5587c6e5b51cad8d02310a9b5b8e1c25b2462022b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/time.inl"
+          },
+          "hashes": {
+            "sha-256": "03cbfb6e84e1e996b42e18fc10c8ae4930af908a48f417692b77ba0982c99097"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/windowbase.inl"
+          },
+          "hashes": {
+            "sha-256": "7a992bccc090f661afbc112a200f0a846fea56051ecbcda2d6e729509ed2c807"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/event.hpp"
+          },
+          "hashes": {
+            "sha-256": "33fceb5846f5afb347ddec9d6ad6cf3d331552076d18b7236a796139779fd808"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/joystick.hpp"
+          },
+          "hashes": {
+            "sha-256": "84f74b8891228ab6be1413f5eb4d8846bc5c4135c22ad6c2467590bf46d55e5e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/string.hpp"
+          },
+          "hashes": {
+            "sha-256": "7d453a16f6b850fe6cbd5b5365df11bdacb8d66716b4819e07b901f1f028abca"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/utf.hpp"
+          },
+          "hashes": {
+            "sha-256": "940f9bce5d4e38e0fe27bb3d22daf5f1eca55cae4baea640aafd7a702a75f609"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/utf.inl"
+          },
+          "hashes": {
+            "sha-256": "3607c2d723349682e4cb7b715940651729c51ad84aa993546e954fac48a336e1"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/string.inl"
+          },
+          "hashes": {
+            "sha-256": "8ef312bcf6e54cd8c0751f8dd466ef259f3fa47f77cde0dd18501711fd27c757"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/keyboard.hpp"
+          },
+          "hashes": {
+            "sha-256": "8609ef78437094d824fc71435f36de686d6b36ef1631f047931e123b885315a3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/mouse.hpp"
+          },
+          "hashes": {
+            "sha-256": "4362721c8ed7cb475a869821142510f13b1f75470f0bd762d23b4d9be1eee074"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/sensor.hpp"
+          },
+          "hashes": {
+            "sha-256": "61b0736a4519afa4b995d8e534a30b3991c2e59370a10ccd6a014537b9079264"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/vector3.hpp"
+          },
+          "hashes": {
+            "sha-256": "66a20a855b8bf7fabb40161cdeb5938daf6d09bb003c0b7cbfc3c3472b066991"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/vector3.inl"
+          },
+          "hashes": {
+            "sha-256": "6edbed8d8c91c64230bd6f6eb012e686872db7e051f00054a44a4e5569695d18"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/event.inl"
+          },
+          "hashes": {
+            "sha-256": "0f61617032c7c4c0f281fd4aa7daa3bf6776a9f702b857e9a570f6212f05eaca"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/clock.hpp"
+          },
+          "hashes": {
+            "sha-256": "904444aa303a68f745f55359b7bf2a5fbd0ff0d855bb533ba05dda5e7c9d924d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/shader.hpp"
+          },
+          "hashes": {
+            "sha-256": "a2495ab6c6c82a22b79ca2d58e4ae808d53f2b75da61f82ae9748033fa581c7f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/glsl.hpp"
+          },
+          "hashes": {
+            "sha-256": "ff38a16e9723477592e23b8ebf9018d94ace5b52e726924f1397066946659ec5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/glsl.inl"
+          },
+          "hashes": {
+            "sha-256": "6e21f9df9ce4043df2fa5f2a072651c1e5118d3bad58109b40d6270bef5879c1"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/sprite.hpp"
+          },
+          "hashes": {
+            "sha-256": "941f0ca733f547521843d6b9ca8768d30f72438274c431d4c5a1a0f127f07ab3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/text.hpp"
+          },
+          "hashes": {
+            "sha-256": "7497b332d48c56a3451a354a22c9fee416a8eecca3112fd362025a62cf415ea6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/graphics/vertexbuffer.hpp"
+          },
+          "hashes": {
+            "sha-256": "5aeb01038f34893bafee18890e8d5477f6f8282455c94625136ed6e06f0ca8db"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window.hpp"
+          },
+          "hashes": {
+            "sha-256": "54d09dfb400dd6126e0da82db442bdf17d62da2b5eddc642cc258a3e9affe6d8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/clipboard.hpp"
+          },
+          "hashes": {
+            "sha-256": "e5693db4c0af9c2db1d8fc50439a6ee6349ebdb018b6ce60b3f1757faf523c7f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/context.hpp"
+          },
+          "hashes": {
+            "sha-256": "01401092fe0365ba1fa9b9ee72257ffbb398213987f239bfd6664ad50ec3bf61"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/cursor.hpp"
+          },
+          "hashes": {
+            "sha-256": "abca7802558acb0d4b3b188feb7ccf5ed042ece59120044c2d09734205e0a3d6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/window/touch.hpp"
+          },
+          "hashes": {
+            "sha-256": "d046642cd5994e32b2d3c87c612eee2cb136facb8795797bb318d9cd6f322d6c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system.hpp"
+          },
+          "hashes": {
+            "sha-256": "668c81f676b0a8d1e8e62ffd1a9f1a1d2eb00b93485a9fe8998ec6097a8b4765"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/err.hpp"
+          },
+          "hashes": {
+            "sha-256": "2973653eb303f7cecc72b6f8c75ef19026308253f9ede40c825f5241662a5743"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/exception.hpp"
+          },
+          "hashes": {
+            "sha-256": "ef8a4c28a4987b5b8045c9dcf19b7f4226f25d886f8bb45be0702badc4d0225d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/fileinputstream.hpp"
+          },
+          "hashes": {
+            "sha-256": "0e535873cd6c3cbc1a869aff7f0fc33af63d00633b9f6d4072e0d334fe766d5e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/inputstream.hpp"
+          },
+          "hashes": {
+            "sha-256": "eb23715da35ab2dfd598d87cb01f95db6acaf08d35edb0ca6566a9060b3d8b72"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/memoryinputstream.hpp"
+          },
+          "hashes": {
+            "sha-256": "fd37c5ffb7ee36daaf1460a5658d2777588c9e67de6acc555af928906f6fc8d5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/system/sleep.hpp"
+          },
+          "hashes": {
+            "sha-256": "33338b2de47aa203514f28f96dbec1c8e9ed4e554b306d4235f7300b6672f680"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network.hpp"
+          },
+          "hashes": {
+            "sha-256": "8de389c555f494479e2f79417a9a5b71acf93a7d5429bb4dffe2297c7793f4f8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/ftp.hpp"
+          },
+          "hashes": {
+            "sha-256": "d3d0526540236a0e73ea9c3e822b8bb5f366169b57d0eb4d9cb6c032c4b780a7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/export.hpp"
+          },
+          "hashes": {
+            "sha-256": "66caaee07da91508510757746259abb269abcaa593f34ac4c78366cadf12e423"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/tcpsocket.hpp"
+          },
+          "hashes": {
+            "sha-256": "72f43d8bd79524900717eabf40aa92b79a6b71540f6560a233738a2686204154"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/socket.hpp"
+          },
+          "hashes": {
+            "sha-256": "ba2380c719ab8a11585c790002da4893c1a6aff02a5cf63bc843156dc611a374"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/sockethandle.hpp"
+          },
+          "hashes": {
+            "sha-256": "9df0a03c9073706a2f27c20f77ddb3f475c6392bbcf28467f833be61d9bfe6c2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/http.hpp"
+          },
+          "hashes": {
+            "sha-256": "f995794f08521d9b17c09d67befe0bd17c9b119c75d0188f807b285555f5642f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/ipaddress.hpp"
+          },
+          "hashes": {
+            "sha-256": "1cb21788f283573bbe3865d00fccfa92953e92c9f5807026733bab47ce485ce1"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/packet.hpp"
+          },
+          "hashes": {
+            "sha-256": "a0f974a5d7725c861ede4a39e53548db177bba7e4f114403cc81ada8ebba9b4d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/socketselector.hpp"
+          },
+          "hashes": {
+            "sha-256": "8e57ea9db7cd4dfe3f669c9086f16268339cc2a08ea8f4f54187bc740d490665"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/tcplistener.hpp"
+          },
+          "hashes": {
+            "sha-256": "5d76267a23ad72317b0448f3ccfb858c55fba0288c468a002a5fb5387500ce7e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/network/udpsocket.hpp"
+          },
+          "hashes": {
+            "sha-256": "fae2aa9fbe56ef52fe75f55a969780491606e3f688dcebecc3a977a1b940fbe3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/sfml/main.hpp"
+          },
+          "hashes": {
+            "sha-256": "5342f06f577f3dfc6aa7005e79e4c4cf20db2411f7700e0d7d1b0c80014f607c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/tgui.hpp"
+          },
+          "hashes": {
+            "sha-256": "1bd70c457a4d6beb71234244420e9a0aceb8246c2fb4fa37e6a72587d4327d22"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/core.hpp"
+          },
+          "hashes": {
+            "sha-256": "7faf9ac4072632a7234008792da35d563aaad02ef0fb60da4040c0f47992f8c0"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/animation.hpp"
+          },
+          "hashes": {
+            "sha-256": "8ea6f2b2c5a036377e1ac194c624f68f9d4da8617b1705fe91a05f09f3d75d2a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/layout.hpp"
+          },
+          "hashes": {
+            "sha-256": "25492d5ec9f2be5cd8c673b5c438a032029e270d21011c2985fd9fbc837638b9"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/config.hpp"
+          },
+          "hashes": {
+            "sha-256": "2226d90908db7c73fdafc3aa242752d9aec2d8dcef548a738da35a1a99701578"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/vector2.hpp"
+          },
+          "hashes": {
+            "sha-256": "8a144842a978b197d7f592cba625028e49c53f4c5d29143c9c681a68a193a6cc"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/string.hpp"
+          },
+          "hashes": {
+            "sha-256": "4ae1d755c5a1cd4d823e456ef32328a4eaf803f47b30464d893363282a93adbf"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/stringview.hpp"
+          },
+          "hashes": {
+            "sha-256": "7a5085a24cfdeae62cf86ead8d55da1906503c5cf0c0fc8c5173b0340974d9c9"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/utf.hpp"
+          },
+          "hashes": {
+            "sha-256": "2f002426e023aa0a3d330a1978dafb666a2ab4fd876afa1f3a2c91810084d337"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/absoluteorrelativevalue.hpp"
+          },
+          "hashes": {
+            "sha-256": "81781d0031a72c8a82c031fbaf4be7a9c8e38ee76a8bca6e0df854a5d76752b4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/global.hpp"
+          },
+          "hashes": {
+            "sha-256": "39e1364ffe3e6203c77ee02702e91938789cc7c133b12268324026cccfc26c67"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/exception.hpp"
+          },
+          "hashes": {
+            "sha-256": "d520d8449ebeb97a095a5031057504090386172b0540514e47017c5763c00a01"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/duration.hpp"
+          },
+          "hashes": {
+            "sha-256": "92e6bd85dcac6b078a123640ec772b36997325dc8449d891900cd0884e1e15b7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/font.hpp"
+          },
+          "hashes": {
+            "sha-256": "bcf8fdaf2ab2fc89fd2f2fd7d5c8a4d5dd9c5d918272018a673900f01896100f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/rect.hpp"
+          },
+          "hashes": {
+            "sha-256": "35afac92aeddd1b9858ddd9694355747a583acf1a44319af6e7cdd2ec68e4377"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/filesystem.hpp"
+          },
+          "hashes": {
+            "sha-256": "ff859b567b79d1948c4ad6d23ad32a75b41be25c7ee3fad2781c7a43b21c4134"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/cursor.hpp"
+          },
+          "hashes": {
+            "sha-256": "7274c38e5805352f64e90fc40b07ad48cf89cfa6f284f5f7b8ade118f667e3c5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/timer.hpp"
+          },
+          "hashes": {
+            "sha-256": "4f05a5a31fe381f91916f4f498be8b1c88e0c47583914b1ac810f52b7ac48360"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/optional.hpp"
+          },
+          "hashes": {
+            "sha-256": "fb199330890a2cf2d8042590a1599d022ef8943d170a616259755c3328c13354"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widget.hpp"
+          },
+          "hashes": {
+            "sha-256": "6a6d9306becad5269a06cf53877229039a369e88f7e5b6b7232e9a2d5d38113a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/signal.hpp"
+          },
+          "hashes": {
+            "sha-256": "81889d60c2ce660561ae107fd608c5ebef03e64f2ee5375ea936908dc622ef1c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/color.hpp"
+          },
+          "hashes": {
+            "sha-256": "e37d7660b0d285555eb5f60d79c904266436cb9f9e96bcd113395d9002e6fc1e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/vertex.hpp"
+          },
+          "hashes": {
+            "sha-256": "7bdeccda6f7532a8422f390f4a0b03d9ba786bf7b00f8cd1aea5a69f7ca745f1"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/sprite.hpp"
+          },
+          "hashes": {
+            "sha-256": "67086cbbb31822fcaffebd8906e554b8fe7f33240fd49e9a362027129177632f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/texture.hpp"
+          },
+          "hashes": {
+            "sha-256": "058899c5e561cff7be2858687bc96981d158269270fc15d3de4a473d022c935c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/texturedata.hpp"
+          },
+          "hashes": {
+            "sha-256": "106a4cea760d7ffca2391a64b68e5e2e23326d19859b4bd8d16c60754716604a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/svgimage.hpp"
+          },
+          "hashes": {
+            "sha-256": "b4956c591211737f9a5dc3e7624af8ecaeb2916cb26563190d7a622cfda3bc1b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/renderer/backendtexture.hpp"
+          },
+          "hashes": {
+            "sha-256": "b723a1bb8be01e1af786ddbc88fcd333b8dc9c6b22d2045fff5c6e9e1184e843"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderstates.hpp"
+          },
+          "hashes": {
+            "sha-256": "713549bde22de1b93782d0579aaae77efdc49fb0436ee9748ade20436e18e1e7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/transform.hpp"
+          },
+          "hashes": {
+            "sha-256": "3a8667b9ff70c7b757d9e21dc91595ec6126f13232254d3c2c8ab2daf9cd1afc"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/copiedptr.hpp"
+          },
+          "hashes": {
+            "sha-256": "725c862220622030e1cbddb0f923ea7f7765d8f885f2c30ff2a86d7e2dddb703"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/event.hpp"
+          },
+          "hashes": {
+            "sha-256": "fa807970b332a982b52a1732989c9fd4968a400af74f6011947fa399faff96ef"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/any.hpp"
+          },
+          "hashes": {
+            "sha-256": "b984f1a7cef7311b26ff64c7d4c67c0a7795dc5b884c25825ba091ac963e798c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/renderer/backendrendertarget.hpp"
+          },
+          "hashes": {
+            "sha-256": "4b87b898964b273b85cf7a2a25ffd2db70c2bc8217341d4271c96f3255994d78"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/text.hpp"
+          },
+          "hashes": {
+            "sha-256": "e184089bb06699f74c61bc7462caf15e4103849abc57a87ee6a9de1c507248dd"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/textstyle.hpp"
+          },
+          "hashes": {
+            "sha-256": "ab8f01c63efa87e4e41b8b8aed1b1c070cf7e0b01db5a6237eeebb3328d453e1"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/outline.hpp"
+          },
+          "hashes": {
+            "sha-256": "284c8a2899d50a56fcf694b4d7293338daa3f286773e40921536990e2360aaa8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/loading/theme.hpp"
+          },
+          "hashes": {
+            "sha-256": "98423ede15db81344b92306a1475d998627bd7c2bb64d6615f117acc3e3c8030"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/loading/themeloader.hpp"
+          },
+          "hashes": {
+            "sha-256": "5251bf8ec8a3046294e77c4118805214f5c375292949e650d7b523f16ce1d4aa"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/loading/dataio.hpp"
+          },
+          "hashes": {
+            "sha-256": "06140d2e02c16f6eae1ff1f6a6623c78855812ddd2dc2187e72bd3040b1bc459"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/widgetrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "57a1d3376b39b4b59f2804aa8b0659a7d272198f5064c00737b6b14b0668fa13"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/objectconverter.hpp"
+          },
+          "hashes": {
+            "sha-256": "90907f88caba18f589ec2a9bce1c5fdd8c373bf6f1d28cbff6729c681ba32505"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/variant.hpp"
+          },
+          "hashes": {
+            "sha-256": "2246bb991d0c76b647759dbec90b066782b5795a4911b3105975067636b109a7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/loading/serializer.hpp"
+          },
+          "hashes": {
+            "sha-256": "30e20132ff1c6e59d9a2106c9bf0c13b212e68fa7146162f4a07df0972a0ef0c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/loading/deserializer.hpp"
+          },
+          "hashes": {
+            "sha-256": "36a530413ea34b2702500457ad953c380c03839b192919b29220323e4e11d5da"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/tooltip.hpp"
+          },
+          "hashes": {
+            "sha-256": "8a9cc84524de75780bf28ec9989b6a2fead7d9fb706a3d930607f403bc9ccc1e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/container.hpp"
+          },
+          "hashes": {
+            "sha-256": "7721e1a0e1aaadc69cd589b7960fad3551e8c0626e71b09a87537a1047abff78"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/subwidgetcontainer.hpp"
+          },
+          "hashes": {
+            "sha-256": "792fe02ce18fa118040de0ff1437c166e4cefbf4d67b217dced129513e3cb152"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/group.hpp"
+          },
+          "hashes": {
+            "sha-256": "0b252ef3aef6738b84e0567c9557278dc7d5f48d6c51ba44f055c731ce3395ff"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/grouprenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "f52d79dfa97ed8c0e15755fe0718a5ea5f59b1383ef0fb3275e700e98a04d9a0"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/copiedsharedptr.hpp"
+          },
+          "hashes": {
+            "sha-256": "f1f6289d759e91dbd7b2965def2923e0df74bb2cf1961380871f1ac2c499d92f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/window/backend.hpp"
+          },
+          "hashes": {
+            "sha-256": "6200b25cdbc7e2c24a3e0dbcdb8c49c7d094a0dd4aebf4905581e4f2d6e759ec"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/font/backendfont.hpp"
+          },
+          "hashes": {
+            "sha-256": "a2807f38c5bba0a9ca0909455c16dae9c619f380611e66620b91b8f2578676b2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/font/backendfontfactory.hpp"
+          },
+          "hashes": {
+            "sha-256": "54ff2258f369d759d1347b6bdbe00c204e392375b37d9a3f0b4b87716d333a37"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/renderer/backendtext.hpp"
+          },
+          "hashes": {
+            "sha-256": "16152913f6da97b3b9eeb731c4df13117d86a6c7ed1b66bbb8fe5128fb4be05d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/renderer/backendrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "d0f7a97bf20af63e6f594d6428ec151000143bd13d3a7b385b7fd980d0bd18eb"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/window/backendgui.hpp"
+          },
+          "hashes": {
+            "sha-256": "c5131891020e3dbf2df9212e64052eb0b3a032c2646e8e26da8258eed81eea67"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/relfloatrect.hpp"
+          },
+          "hashes": {
+            "sha-256": "b6e36f6a0b8b0d66d723f4a853302e269fc3e33623274b28add4b637b132ee14"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/twofingerscrolldetect.hpp"
+          },
+          "hashes": {
+            "sha-256": "80bf3cd4ad8686a35c2aa1a983a4e5135ddf75d6cce8444e7685f5fce475e88f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/loading/widgetfactory.hpp"
+          },
+          "hashes": {
+            "sha-256": "23c6f0eb080f3d12734b6d9a9c267fced73b0ca675a8ed95abb6893dd1bb99d7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/allwidgets.hpp"
+          },
+          "hashes": {
+            "sha-256": "be3bc4110421861bb6f927d4ef4be4bcccefabe55da6cfe8e913723a5d7047e0"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/bitmapbutton.hpp"
+          },
+          "hashes": {
+            "sha-256": "1abfef5beea3d839d8535d38ad8aaa230498bac070021f7a6b0d9266c00901a9"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/button.hpp"
+          },
+          "hashes": {
+            "sha-256": "d2212711bf2a74cdcd8fb7b49ad9dfe00786f863f27850224408383cd17b4108"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/buttonbase.hpp"
+          },
+          "hashes": {
+            "sha-256": "aab9f3a1d0fbd61c5a90437f45428f2f0cd4c965e3c58edfe8e355d03edd3033"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/buttonrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "04814874a921e6b6281e944e19fa1a528f818af893572ed433eb558f48353dfb"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/clickablewidget.hpp"
+          },
+          "hashes": {
+            "sha-256": "2e69fa0b840782d9a87d13cce6dda2ad63869ced5466576ed3b5fcb86503419f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/components.hpp"
+          },
+          "hashes": {
+            "sha-256": "1d21588d27048e1cc4727b2d8a664b174a611e3fff419e2ff203d764cd24b405"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/chatbox.hpp"
+          },
+          "hashes": {
+            "sha-256": "0c61166c15b9240698e41f6ba920517d97473993d59a4210927955cb4d83b3a2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/scrollbar.hpp"
+          },
+          "hashes": {
+            "sha-256": "d89eb1beaa800d9753a837b699d693af5f6f35592303ec5e9cd0aa2a83c7c8b7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/scrollbarrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "285bdcc5497bbcc6fc1e21f0b566c17732b5efe330ec2cd8ce1c0af579bd7af5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/chatboxrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "c6506556832f6ad514438d7cb64446fb1a8ce20b9a5815cf5d4ae3451f1447b4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/checkbox.hpp"
+          },
+          "hashes": {
+            "sha-256": "5d0139977bd79fd6455582a56be90abbe602924e0ed59d3e06f883ec2d3154a8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/checkboxrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "1deeeb5dacfb970f9d26392a5b50459359ed0d87331437f1c398c17980749c6a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/radiobuttonrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "726888fbe400afc784b4f7262a998a2096fd2d8a6d1510babe3ffc370f605af0"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/radiobutton.hpp"
+          },
+          "hashes": {
+            "sha-256": "5ed6470ed385e69f0874523380cc3073c68e9637bc68c65e5ad62512cc22d7c5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/childwindow.hpp"
+          },
+          "hashes": {
+            "sha-256": "d1453cb0ce9d98b2d00de61a3422edbe40ce3376f57e0306c03668a5ae63ca97"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/childwindowrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "81752554f5017e0a5e784c432f9f8cd76cd94083f766b804c5733b91423fe58c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/colorpicker.hpp"
+          },
+          "hashes": {
+            "sha-256": "e9ac59c05677d0aa0d124ea92de4a6a5f83ac67fb12d0cc44358d5f9ae5aa81d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/slider.hpp"
+          },
+          "hashes": {
+            "sha-256": "f38b0530c49a5b87cd466824a41b8974af91be30d923578ec5f56d8f3a28b4e2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/sliderrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "882769a635d84fcf0f48c45d6a284aaf9785b43b4d8ba76a817ba7d64a1c767f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/panel.hpp"
+          },
+          "hashes": {
+            "sha-256": "f39440162371983118f795c023b17fc0c0743aca207327d617bc38146630169a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/panelrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "001e32533b52cf89dff077f894ca4bd7ac67a290e4251c76cb7ceac72f779679"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/colorpickerrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "7571eb97d753ce9330ec0863dd0ff91de6e60d26d5593225ef2060606a1bff82"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/combobox.hpp"
+          },
+          "hashes": {
+            "sha-256": "13d0288a389fb875cd2dac0904fa123e9aadd03d81e0a71f9e0bead0f6b068b5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/listbox.hpp"
+          },
+          "hashes": {
+            "sha-256": "13330fb72f557f7f4080ba7190e320496527f36e8a010d175453f2aadd64c1da"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/listboxrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "e3f8149bf909039a7a24e08719ad2cd88d8269fc03f071d976281bfa2205f5fe"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/comboboxrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "78eca5cc6e2158c4ebc9bed08955894be6763f8e7ff1100060b611d8b905975e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/contextmenu.hpp"
+          },
+          "hashes": {
+            "sha-256": "d617a4cad1a27fbfccabdc6e1ef991ab98ad1e54fa90191ed825c8669044e42b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/menuwidgetbase.hpp"
+          },
+          "hashes": {
+            "sha-256": "d8b7461fc5029bbbf1dddfad8d2e5431aafcfb92e512ad81fc544faf24c68b6e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/menuwidgetbaserenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "5f2e35ff84d425095a25b613dd748325f139abc8eba4d05d7db3bc64a5e5a05a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/contextmenurenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "bd1ce2ece5a280bffabc02545bbbfa69f7fe7c592ffdbe03b4fe2271e1e0bbc3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/editbox.hpp"
+          },
+          "hashes": {
+            "sha-256": "1b567277eeaf0811764354eb3570aa6f356e52ba2e270b9419b4a12fc2e01a97"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/editboxrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "0635c6f0546d4bd88a6fc274f3b9bca820d0849e136dcd38cc464c4043667e3e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/editboxslider.hpp"
+          },
+          "hashes": {
+            "sha-256": "86a677b2de322cdfd6cc9c9516ea95ab679c137133d28a0c3ae60f583afbed20"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/filedialog.hpp"
+          },
+          "hashes": {
+            "sha-256": "468436fbfeee8f979b080447b7d26489791bfeda6fa9c6d812f219bd04bafbcd"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/label.hpp"
+          },
+          "hashes": {
+            "sha-256": "4c1910d1f4a7eef636c98fc530c98aa42edeefe6ab445c471d8a3d03009abd88"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/labelrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "c68a1871b94803fc9ab7ada157fdb93b5e5da96ef32a2a496e3a8001e7d2a8b9"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/listview.hpp"
+          },
+          "hashes": {
+            "sha-256": "1faf40e014f6890e35adee8149dde5559a48efa7ed18d7256e60ca67769490c2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/listviewrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "4d38ce83bfb4cfb97c8209a2b575a1632256151b8ec20215e8518034417f9aca"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/filedialogrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "6ba9ee856ce2177afdf0f5039f5507cf170ad167a709dd006e2983e32f573e33"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/grid.hpp"
+          },
+          "hashes": {
+            "sha-256": "03c69205f6c74a055ff7d6cde2525c99ddab4c73cdc1ddd2636bb368959e106f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/growhorizontallayout.hpp"
+          },
+          "hashes": {
+            "sha-256": "524fa8714978808526d42c8714e932c95a278560e901ee8aa4121f6b05ab59bd"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/boxlayoutratios.hpp"
+          },
+          "hashes": {
+            "sha-256": "0df214e23b8af56d7fc71b68362836e6fbcead4f2b847c2a4cc4d777ec479697"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/boxlayout.hpp"
+          },
+          "hashes": {
+            "sha-256": "cf735bc35aa00303f02543936d15353219a725ac71830de0e7eb102fd6b8e4b8"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/boxlayoutrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "ef8baa53af4474d0f6f4bff53a2aa96d0516dd6cefda2216f84d5fae097f0e67"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/growverticallayout.hpp"
+          },
+          "hashes": {
+            "sha-256": "6f8678f32d7065b14ee852e8e5ccbb6d3c65ed35f58128ee7cc86f7603892ba2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/horizontallayout.hpp"
+          },
+          "hashes": {
+            "sha-256": "3f842be24dd03b05a3793cd9431a45dca995b0faf13639222eb295510f22a8ae"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/horizontalwrap.hpp"
+          },
+          "hashes": {
+            "sha-256": "21f20ddc9dde8a5a6365a073e5ad667045aa8c13aafc174dd22ebcd6888149e3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/knob.hpp"
+          },
+          "hashes": {
+            "sha-256": "9e43f5a15865ecdccdebec99c4f8badf540471210d787e40920aca8b4a17dcf5"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/knobrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "2314824372fc545ecc344ec7a49166b8d27a8fd121616b4dd27d19f02a91ffcb"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/menubar.hpp"
+          },
+          "hashes": {
+            "sha-256": "580783db58a6c276a5b0a5c7321eb5b68418293c7b0981f3274254bd0edb38f3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/menubarrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "3d6cfed7c06764a1f8c5eb1a3b181ea7db6c39238834ff757e73961c8b14d602"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/messagebox.hpp"
+          },
+          "hashes": {
+            "sha-256": "4e39819e553f344a7f9a608f1a15f1eeb7980f59936f04a128d6eb7ca61d212c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/messageboxrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "dceb96ec271071d4d9e6e64f6ec57e8e5bf80a5e5db711eef60e203c3ab04bf1"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/panellistbox.hpp"
+          },
+          "hashes": {
+            "sha-256": "686d874126f003205cd1b97b5f27d2e1b7980fb45b03a00b447dae7180fbf3fb"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/scrollablepanel.hpp"
+          },
+          "hashes": {
+            "sha-256": "f8c28177ff674ceec1ab46bf364fdf81d0bc13505c8084e94f81480d365d83ce"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/scrollablepanelrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "f1ab2759165984a1309f8fe4b6bd44bea3024307789e7f41de4fe43ce78500a3"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/panellistboxrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "978a7b43a552be29b6ddbfdafe2a56113ce0e73ed1802820a0fc49d16fb8f1ca"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/picture.hpp"
+          },
+          "hashes": {
+            "sha-256": "bdd31acd4578a1c6cb88ef8743a1976dafb1883cb21901ee56afbd004c83e455"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/picturerenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "205f30fcaafa0f5e617a1e2d7f587275c10fde11d5108f6682dc31e73a5c1ce4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/progressbar.hpp"
+          },
+          "hashes": {
+            "sha-256": "5670327347aa959822ac00aa0459aa82b0910ef42c796447093f3060b4f5af6b"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/progressbarrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "b7c9b8dd538d80f16d1f274d0898d378f7e5e7fa2834c1524e2c0ebb5c04b1bb"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/radiobuttongroup.hpp"
+          },
+          "hashes": {
+            "sha-256": "c76782c0cf4fbe5aa90e33c9540cf31e16c0667ece4c015699a089d8e1f2989c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/rangeslider.hpp"
+          },
+          "hashes": {
+            "sha-256": "24984d3ac68513334af57e06c1b0155811c3a7cfce281734528d9a7846897e53"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/rangesliderrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "48bd2d8452b72e8127d051b900ce392d9d7c8581eb8a5f1b173b218eb15cb57f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/richtextlabel.hpp"
+          },
+          "hashes": {
+            "sha-256": "8b902f035eedbdb0f76a73f17f14827e47b12809da61f4c1bf8c7b65b08ccee7"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/separatorline.hpp"
+          },
+          "hashes": {
+            "sha-256": "daa03019ae03d4cc38085f5024f5787dd0117f087a61eb3c970bb9d4958f7e17"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/separatorlinerenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "4e82caf9f181ed04d4cddb72740f955ab496b25113f2af8785f11167e9a84888"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/spinbutton.hpp"
+          },
+          "hashes": {
+            "sha-256": "83af1fc591b43d99e8daaa6b284ee302f436615d2e8a3723d3f73fc89f87cda1"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/spinbuttonrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "c06ac21646881c99db022ca9aa8fed784c5dc18081635709d8bd3d1704935c0d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/spincontrol.hpp"
+          },
+          "hashes": {
+            "sha-256": "678361cd43ba29f5f3cb7104ba60a7938fd233eba1120a00ad66dda4b21b4206"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/splitcontainer.hpp"
+          },
+          "hashes": {
+            "sha-256": "f98c846fc0cd0f60c9e8b093c2c9b6caeebe8480fe1267c72e6ff31237ba7ac4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/splitcontainerrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "2c9c7a03a1eb1fd832c07320f7df24da9914b8c4fbec90ab2289ed50cccead2f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/tabs.hpp"
+          },
+          "hashes": {
+            "sha-256": "fb587dff3e003519ba1114c655a80fe4065f1f27e76a5507f68869b523eb95c2"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/tabsbase.hpp"
+          },
+          "hashes": {
+            "sha-256": "9df5beec4ea54794ffbe08c6a715e04a5642b6ac73fe62e3d7ebca1b61b456e1"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/tabsrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "a451106f98ff066b74575390194d067db93edc37bd3af2c48ec061e1f973cf7a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/tabcontainer.hpp"
+          },
+          "hashes": {
+            "sha-256": "d82b9430428cc4c969345dda95bc0061459143e8977a3be35fc5a7c44aae2a88"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/textarea.hpp"
+          },
+          "hashes": {
+            "sha-256": "e11b71633f4c0b8cc9282b112b71e80cc418a7981a22b7ff4f2fcb087b9cd171"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/textarearenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "370a570ba232d3b0e5f123b3b2dc6ed5e3d23d5d4c482aa4720c8303ff755cb0"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/togglebutton.hpp"
+          },
+          "hashes": {
+            "sha-256": "ad1809b77dfc1aa7eef7a1d1cb0814f667a4d1a1407e397892afc9ee12b9d275"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/treeview.hpp"
+          },
+          "hashes": {
+            "sha-256": "fa5d810b18ae9fd8c41674ac395c1b5a4f29f45eb37761e092372626aa038107"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/renderers/treeviewrenderer.hpp"
+          },
+          "hashes": {
+            "sha-256": "f038e29988abb76953d8d9404f870d119a3f5ba42a1a8da4404b7e1eeafb90ee"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/verticallayout.hpp"
+          },
+          "hashes": {
+            "sha-256": "9c74f3409d57be73b32df0b1b8868fc6c3abfcf82baf0d7d607fec01d7b9369c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/verticaltabs.hpp"
+          },
+          "hashes": {
+            "sha-256": "723524515736f6fc4a3cd8c4e32ff95e390d222ab047053312e5a47dd572941e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/sfml-graphics.hpp"
+          },
+          "hashes": {
+            "sha-256": "e463a8f9cfa72f7b189a5b7c2613aa0ddce1841e0e9c3fb5e135851c092eec7c"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/window/sfml/backendsfml.hpp"
+          },
+          "hashes": {
+            "sha-256": "5e066983fbac3a803f5e7f984245bc5ada86ee89cc67c6db82f5243a453e6dd6"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/window/sfml/backendguisfml.hpp"
+          },
+          "hashes": {
+            "sha-256": "bdb039b1f7b537a92e8db313edb500ea09e2c137419332dbdb80796b1b0ab525"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/renderer/sfml-graphics/backendrenderersfml.hpp"
+          },
+          "hashes": {
+            "sha-256": "a75b4c954372226ea18531eeebb7775f4d57e5adbade094eca6705c6ccdc10af"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/renderer/sfml-graphics/backendtexturesfml.hpp"
+          },
+          "hashes": {
+            "sha-256": "1a01c853aa8c492f18d123632f20b1cb889d4bd990f312800defaff50ed79a5f"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/renderer/sfml-graphics/backendrendertargetsfml.hpp"
+          },
+          "hashes": {
+            "sha-256": "2ff6bed0be224acb8ac9d45da5ea8f5412cb6c2c7a069b8e092cfae0b8cd203a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/renderer/sfml-graphics/canvassfml.hpp"
+          },
+          "hashes": {
+            "sha-256": "bfa5af70a60b892a2863bdfe00e53424b2fcaa7c6a7ebab4e6ecac2765130307"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/widgets/canvasbase.hpp"
+          },
+          "hashes": {
+            "sha-256": "e80c2ccc622cd8074a497cbde22af727e036994d4d362dafa8cdb6ab132968ba"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/include/tgui/backend/font/sfml-graphics/backendfontsfml.hpp"
+          },
+          "hashes": {
+            "sha-256": "164dc32eb24847c102edc67f21214ae54ff09d1035dd81b131b00b396580d9db"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/awd/www/www/player.h"
+          },
+          "hashes": {
+            "sha-256": "7b6519aa2776a2e976d75279d164e42564f8f6f23513042760627484de6f05ba"
+          }
+        }
+      ]
+    }
+  ]
+}

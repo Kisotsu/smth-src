@@ -1,0 +1,125 @@
+﻿  mapSys.cpp
+E:\awd\www\www\player.h(2,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'mapSys.cpp')
+  
+E:\awd\www\www\mapSys.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'mapSys.cpp')
+  
+E:\awd\www\www\mapSys.cpp(8,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+E:\awd\www\www\mapSys.cpp(11,89): warning C4267: 'argument': conversion from 'size_t' to '_Ty', possible loss of data
+E:\awd\www\www\mapSys.cpp(11,89): warning C4267:         with
+E:\awd\www\www\mapSys.cpp(11,89): warning C4267:         [
+E:\awd\www\www\mapSys.cpp(11,89): warning C4267:             _Ty=unsigned int
+E:\awd\www\www\mapSys.cpp(11,89): warning C4267:         ]
+E:\awd\www\www\mapSys.cpp(25,14): warning C4244: 'argument': conversion from 'double' to 'const unsigned __int64', possible loss of data
+E:\awd\www\www\mapSys.cpp(25,22): warning C4244: 'argument': conversion from 'double' to 'const unsigned __int64', possible loss of data
+E:\awd\www\www\mapSys.cpp(12,14): warning C4101: 'npcPosY': unreferenced local variable
+E:\awd\www\www\mapSys.cpp(56,17): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+E:\awd\www\www\mapSys.cpp(56,17): warning C4244:         with
+E:\awd\www\www\mapSys.cpp(56,17): warning C4244:         [
+E:\awd\www\www\mapSys.cpp(56,17): warning C4244:             T=unsigned int
+E:\awd\www\www\mapSys.cpp(56,17): warning C4244:         ]
+E:\awd\www\www\mapSys.cpp(57,17): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+E:\awd\www\www\mapSys.cpp(57,17): warning C4244:         with
+E:\awd\www\www\mapSys.cpp(57,17): warning C4244:         [
+E:\awd\www\www\mapSys.cpp(57,17): warning C4244:             T=unsigned int
+E:\awd\www\www\mapSys.cpp(57,17): warning C4244:         ]
+E:\awd\www\www\mapSys.cpp(60,23): warning C4834: discarding return value of function with [[nodiscard]] attribute
+E:\awd\www\www\mapSys.cpp(172,14): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+E:\awd\www\www\mapSys.cpp(172,14): warning C4244:         with
+E:\awd\www\www\mapSys.cpp(172,14): warning C4244:         [
+E:\awd\www\www\mapSys.cpp(172,14): warning C4244:             T=unsigned int
+E:\awd\www\www\mapSys.cpp(172,14): warning C4244:         ]
+E:\awd\www\www\mapSys.cpp(173,14): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+E:\awd\www\www\mapSys.cpp(173,14): warning C4244:         with
+E:\awd\www\www\mapSys.cpp(173,14): warning C4244:         [
+E:\awd\www\www\mapSys.cpp(173,14): warning C4244:             T=unsigned int
+E:\awd\www\www\mapSys.cpp(173,14): warning C4244:         ]
+E:\awd\www\www\mapSys.cpp(174,13): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+E:\awd\www\www\mapSys.cpp(174,13): warning C4244:         with
+E:\awd\www\www\mapSys.cpp(174,13): warning C4244:         [
+E:\awd\www\www\mapSys.cpp(174,13): warning C4244:             T=unsigned int
+E:\awd\www\www\mapSys.cpp(174,13): warning C4244:         ]
+E:\awd\www\www\mapSys.cpp(175,13): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+E:\awd\www\www\mapSys.cpp(175,13): warning C4244:         with
+E:\awd\www\www\mapSys.cpp(175,13): warning C4244:         [
+E:\awd\www\www\mapSys.cpp(175,13): warning C4244:             T=unsigned int
+E:\awd\www\www\mapSys.cpp(175,13): warning C4244:         ]
+E:\awd\www\www\mapSys.cpp(195,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+E:\awd\www\www\mapSys.cpp(198,20): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\awd\www\www\mapSys.cpp(203,36): warning C4244: 'argument': conversion from 'float' to 'const unsigned __int64', possible loss of data
+E:\awd\www\www\mapSys.cpp(203,63): warning C4244: 'argument': conversion from 'float' to 'const unsigned __int64', possible loss of data
+  miniMap.cpp
+E:\awd\www\www\player.h(2,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'miniMap.cpp')
+  
+E:\awd\www\www\miniMap.h(13,40): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\awd\www\www\miniMap.h(13,40): warning C4244:         with
+E:\awd\www\www\miniMap.h(13,40): warning C4244:         [
+E:\awd\www\www\miniMap.h(13,40): warning C4244:             T=float
+E:\awd\www\www\miniMap.h(13,40): warning C4244:         ]
+  (compiling source file 'miniMap.cpp')
+  
+E:\awd\www\www\miniMap.h(13,28): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\awd\www\www\miniMap.h(13,28): warning C4244:         with
+E:\awd\www\www\miniMap.h(13,28): warning C4244:         [
+E:\awd\www\www\miniMap.h(13,28): warning C4244:             T=float
+E:\awd\www\www\miniMap.h(13,28): warning C4244:         ]
+  (compiling source file 'miniMap.cpp')
+  
+E:\awd\www\www\miniMap.cpp(30,16): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+E:\awd\www\www\miniMap.cpp(30,16): warning C4244:         with
+E:\awd\www\www\miniMap.cpp(30,16): warning C4244:         [
+E:\awd\www\www\miniMap.cpp(30,16): warning C4244:             T=unsigned int
+E:\awd\www\www\miniMap.cpp(30,16): warning C4244:         ]
+E:\awd\www\www\miniMap.cpp(31,16): warning C4244: 'initializing': conversion from 'T' to 'float', possible loss of data
+E:\awd\www\www\miniMap.cpp(31,16): warning C4244:         with
+E:\awd\www\www\miniMap.cpp(31,16): warning C4244:         [
+E:\awd\www\www\miniMap.cpp(31,16): warning C4244:             T=unsigned int
+E:\awd\www\www\miniMap.cpp(31,16): warning C4244:         ]
+  raycaster.cpp
+E:\awd\www\www\player.h(2,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'raycaster.cpp')
+  
+E:\awd\www\www\raycaster.cpp(39,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+E:\awd\www\www\raycaster.cpp(44,24): warning C4018: '>': signed/unsigned mismatch
+E:\awd\www\www\raycaster.cpp(196,26): warning C4834: discarding return value of function with [[nodiscard]] attribute
+  storeSys.cpp
+E:\awd\www\www\player.h(2,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'storeSys.cpp')
+  
+  www.cpp
+E:\awd\www\www\PhotoResizer.h(17,25): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'www.cpp')
+  
+E:\awd\www\www\player.h(2,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'www.cpp')
+  
+E:\awd\www\www\miniMap.h(13,40): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\awd\www\www\miniMap.h(13,40): warning C4244:         with
+E:\awd\www\www\miniMap.h(13,40): warning C4244:         [
+E:\awd\www\www\miniMap.h(13,40): warning C4244:             T=float
+E:\awd\www\www\miniMap.h(13,40): warning C4244:         ]
+  (compiling source file 'www.cpp')
+  
+E:\awd\www\www\miniMap.h(13,28): warning C4244: 'argument': conversion from 'int' to 'T', possible loss of data
+E:\awd\www\www\miniMap.h(13,28): warning C4244:         with
+E:\awd\www\www\miniMap.h(13,28): warning C4244:         [
+E:\awd\www\www\miniMap.h(13,28): warning C4244:             T=float
+E:\awd\www\www\miniMap.h(13,28): warning C4244:         ]
+  (compiling source file 'www.cpp')
+  
+E:\awd\www\www\mapSys.h(5,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'www.cpp')
+  
+E:\awd\www\www\www.cpp(19,22): warning C4834: discarding return value of function with [[nodiscard]] attribute
+E:\awd\www\www\www.cpp(30,25): warning C4834: discarding return value of function with [[nodiscard]] attribute
+E:\awd\www\www\www.cpp(167,34): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+E:\awd\www\www\www.cpp(190,48): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+E:\awd\www\www\www.cpp(190,43): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  Generating code
+  295 of 5114 functions ( 5.8%) were compiled, the rest were copied from previous compilation.
+    104 functions were new in current compilation
+    241 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  www.vcxproj -> E:\awd\www\x64\Release\www.exe

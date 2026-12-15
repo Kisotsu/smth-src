@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{3b7d955a-4177-4fc5-8d71-15f28f7bd351}</ProjectGuid>
+    <RootNamespace>www</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir)include\;$(SolutionDir)include\TGUI;$(SolutionDir)include\imgui;$(SolutionDir)www\IMGUI</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>sfml-graphics-d.lib;sfml-audio-d.lib;sfml-window-d.lib;sfml-system-d.lib;%(AdditionalDependencies);tgui-d.lib;opengl32.lib;opencv_world4130d.lib</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>SFML_STATIC;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <AdditionalIncludeDirectories>$(SolutionDir)include\;$(SolutionDir)include\TGUI;$(SolutionDir)include\imgui;$(SolutionDir)www\IMGUI</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>$(SolutionDir)lib</AdditionalLibraryDirectories>
+      <AdditionalDependencies>tgui-s.lib;opengl32.lib;sfml-graphics-s.lib;sfml-window-s.lib;sfml-audio-s.lib;sfml-system-s.lib;opencv_world4130.lib;freetype.lib;winmm.lib;gdi32.lib;flac.lib;ogg.lib;vorbis.lib;vorbisfile.lib;$(CoreLibraryDependencies);%(AdditionalDependencies)</AdditionalDependencies>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="generateDungeon.cpp" />
+    <ClCompile Include="mapSys.cpp" />
+    <ClCompile Include="MoneyChart.cpp" />
+    <ClCompile Include="PhotoResizer.cpp" />
+    <ClCompile Include="pong.cpp" />
+    <ClCompile Include="equipment.cpp" />
+    <ClCompile Include="IMGUI\imgui-SFML.cpp" />
+    <ClCompile Include="IMGUI\imgui.cpp" />
+    <ClCompile Include="IMGUI\imgui_draw.cpp" />
+    <ClCompile Include="IMGUI\imgui_tables.cpp" />
+    <ClCompile Include="IMGUI\imgui_widgets.cpp" />
+    <ClCompile Include="miniMap.cpp" />
+    <ClCompile Include="player.cpp" />
+    <ClCompile Include="raycaster.cpp" />
+    <ClCompile Include="SelbaWard\BitmapFont.cpp" />
+    <ClCompile Include="SelbaWard\BitmapText.cpp" />
+    <ClCompile Include="SelbaWard\ConsoleScreen.cpp" />
+    <ClCompile Include="SelbaWard\Crosshair.cpp" />
+    <ClCompile Include="SelbaWard\ElasticSprite.cpp" />
+    <ClCompile Include="SelbaWard\FrameTransition.cpp" />
+    <ClCompile Include="SelbaWard\GallerySprite.cpp" />
+    <ClCompile Include="SelbaWard\Line.cpp" />
+    <ClCompile Include="SelbaWard\NinePatch.cpp" />
+    <ClCompile Include="SelbaWard\PieChart.cpp" />
+    <ClCompile Include="SelbaWard\PixelDisplay.cpp" />
+    <ClCompile Include="SelbaWard\Polygon.cpp" />
+    <ClCompile Include="SelbaWard\ProgressBar.cpp" />
+    <ClCompile Include="SelbaWard\Ring.cpp" />
+    <ClCompile Include="SelbaWard\SpinningCard.cpp" />
+    <ClCompile Include="SelbaWard\Spline.cpp" />
+    <ClCompile Include="SelbaWard\Sprite3d.cpp" />
+    <ClCompile Include="SelbaWard\SpriteBatch.cpp" />
+    <ClCompile Include="SelbaWard\Starfield.cpp" />
+    <ClCompile Include="SelbaWard\Starfield3d.cpp" />
+    <ClCompile Include="storeSys.cpp" />
+    <ClCompile Include="test.cpp" />
+    <ClCompile Include="www.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="generateDungeon.h" />
+    <ClInclude Include="mapSys.h" />
+    <ClInclude Include="MoneyChart.h" />
+    <ClInclude Include="PhotoResizer.h" />
+    <ClInclude Include="pong.h" />
+    <ClInclude Include="equipment.h" />
+    <ClInclude Include="IMGUI\imconfig-SFML.h" />
+    <ClInclude Include="IMGUI\imgui-SFML.h" />
+    <ClInclude Include="IMGUI\imgui-SFML_export.h" />
+    <ClInclude Include="IMGUI\imgui.h" />
+    <ClInclude Include="IMGUI\imgui_internal.h" />
+    <ClInclude Include="IMGUI\imstb_rectpack.h" />
+    <ClInclude Include="IMGUI\imstb_textedit.h" />
+    <ClInclude Include="IMGUI\imstb_truetype.h" />
+    <ClInclude Include="main.h" />
+    <ClInclude Include="miniMap.h" />
+    <ClInclude Include="player.h" />
+    <ClInclude Include="raycaster.h" />
+    <ClInclude Include="SelbaWard.hpp" />
+    <ClInclude Include="SelbaWard\BitmapFont.hpp" />
+    <ClInclude Include="SelbaWard\BitmapText.hpp" />
+    <ClInclude Include="SelbaWard\Common.hpp" />
+    <ClInclude Include="SelbaWard\ConsoleScreen.hpp" />
+    <ClInclude Include="SelbaWard\Crosshair.hpp" />
+    <ClInclude Include="SelbaWard\ElasticSprite.hpp" />
+    <ClInclude Include="SelbaWard\FrameTransition.hpp" />
+    <ClInclude Include="SelbaWard\GallerySprite.hpp" />
+    <ClInclude Include="SelbaWard\Line.hpp" />
+    <ClInclude Include="SelbaWard\NinePatch.hpp" />
+    <ClInclude Include="SelbaWard\PaletteEnums.hpp" />
+    <ClInclude Include="SelbaWard\PieChart.hpp" />
+    <ClInclude Include="SelbaWard\PixelDisplay.hpp" />
+    <ClInclude Include="SelbaWard\Polygon.hpp" />
+    <ClInclude Include="SelbaWard\ProgressBar.hpp" />
+    <ClInclude Include="SelbaWard\Ring.hpp" />
+    <ClInclude Include="SelbaWard\SpinningCard.hpp" />
+    <ClInclude Include="SelbaWard\Spline.hpp" />
+    <ClInclude Include="SelbaWard\Sprite3d.hpp" />
+    <ClInclude Include="SelbaWard\SpriteBatch.hpp" />
+    <ClInclude Include="SelbaWard\Starfield.hpp" />
+    <ClInclude Include="SelbaWard\Starfield3d.hpp" />
+    <ClInclude Include="SelbaWard\TileMap.hpp" />
+    <ClInclude Include="storeSys.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="asci.frag" />
+    <None Include="SelbaWard\TileMap.inl" />
+    <None Include="shader.frag" />
+    <None Include="shader.vert" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="hej.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

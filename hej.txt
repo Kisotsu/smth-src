@@ -1,0 +1,6 @@
+Mapa Raycaster = 
+1 = Wall
+0 = 
+3 = Doors
+5 = Exit
+4 = Chest
